@@ -18,6 +18,7 @@ UsernameBlacklist:
 
   # [...]
 ```
+__enable:__ (bool)
 
 # UsernameBlacklist
 
