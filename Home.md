@@ -2,7 +2,7 @@
 
 Aloha, now you are reading this, i think you wish to know more about __ts3observer__.
 
-This tool's target is to observe your TeamSpeak3-Server and manage Clients and Channels the way you wish.
+This tool's target is to observe your TeamSpeak3-Server and manage Clients, groups and Channels the way you wish.
 
 # Installation
 
