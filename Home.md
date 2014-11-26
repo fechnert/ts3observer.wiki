@@ -22,6 +22,21 @@ git pull origin master
 
 # Configuration
 
+You configure this tool as simple as you make a sandwich. Because it's yaml! _Yay_
+
+Okay seriously, the config is really clear.
+
+#### The Header:
+```yaml
+global:
+  telnet:
+    host: localhost
+    port: 10011
+    user: query_username
+    pass: query_password
+    serv: 1
+```
+
 # Usage
 
 [Debian 7]:http://www.debian.org/
