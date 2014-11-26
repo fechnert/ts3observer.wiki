@@ -60,7 +60,7 @@ features:
 I don't want to explain the configuration of features here a lot.  
 Every [Feature] has the same header, the toggle to enable it and the white- and blacklist part for users and channels.
 
-After that, the feature-specific configuration starts. To read more about this, continure [here](https://github.com/HWDexperte/ts3observer/wiki/Features#configuration).
+After that, the feature-specific configuration starts. To read more about this, continure [here](https://github.com/HWDexperte/ts3observer/wiki/Features#global-feature-configuration).
 
 
 # Usage
