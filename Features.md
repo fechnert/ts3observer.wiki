@@ -19,7 +19,7 @@ Disabled Features are ignored and won't even be imported.
 As i mentioned before, Features can manage clients, groups __and/or__ channels.  
 To configure a feature to only affect a list of channels, or on the other way, exclude some channels or clients or groups etc. from being affected, every feature has a white- and blacklist part.
 
-For example, i want my Feature to affect the channels 12, 26 and 45, but exclude the admin-client and my VIP-group (id=8), the config looks like this:
+For example, i want my Feature to affect the channels 12, 26 and 45, but exclude the admin-client and my VIP-group _(id=8)_, the config looks like this:
 ```yaml
 UsernameBlacklist:
   enable: True
@@ -28,15 +28,14 @@ UsernameBlacklist:
   group_blacklist: [8]
   client_blacklist:
     - 0walCpTpCG74d0qDBtEyn5PMKpI=
-
-  client_whitelist: []
-  client_blacklist: []
-  group_whitelist: []
-  group_blacklist: []
-  channel_whitelist: []
-  channel_blacklist: []
 ```
-Or i wish to 
+Or i wish to only affect my guest-group _(id=2)_ but exclude a special friend:
+```yaml
+# [...]
+group_whitelist: [2]
+client_blacklist:
+  - 32alCpTpCG74h0qDBtqynHuf69L=
+```
 
 # UsernameBlacklist
 
