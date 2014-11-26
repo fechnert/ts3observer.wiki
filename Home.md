@@ -1,5 +1,4 @@
 # Welcome
-__Hallo__
 
 # Installation
 
