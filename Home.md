@@ -1,1 +1,7 @@
-Welcome to the ts3observer wiki!
+# Welcome
+
+# Installation
+
+# Configuration
+
+# Usage
