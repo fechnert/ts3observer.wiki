@@ -26,7 +26,7 @@ You configure this tool as simple as you make a sandwich. Because it's yaml! _Ya
 
 Okay seriously, the config is really clear.
 
-#### The Header:
+##### The Header
 ```yaml
 global:
   telnet:
@@ -37,7 +37,25 @@ global:
     serv: 1
 ```
 
+##### The Features
+```yaml
+features:
+  UsernameBlacklist:
+    enable: True
+    # [...]
+  IdleManagement:
+    enable: True
+    # [...]
+  MusicbotDetect:
+    enable: True
+    # [...]
+```
+I don't want to explain the configuration of features here a lot.  
+Every [Feature]
+
+
 # Usage
 
 [Debian 7]:http://www.debian.org/
 [Ubuntu 14.04]:http://www.ubuntu.com/
+[Feature]:https://github.com/HWDexperte/ts3observer/wiki/Features
