@@ -9,16 +9,16 @@ Features work and think independent of each other, can be enabled or disabled in
 As i mentioned before, Features can manage clients, groups __and/or__ channels.  
 To configure features to only affect a list of channels, or on the other way, exclude some channels or clients or groups etc. from being affected, feature has a white- and blacklist part.
 
-To define global rules, all features inherit from a __Base__-Feature. This Feature __must__ have all rules set, empty or not. All other features __can__ overwrite specific rules.
+To define global rules, all features inherit from a __Base__-Feature. This Feature __must__ have the complete set of rules defined, empty or not. All other features __can__ overwrite specific rules.
 
-For example, i want that all my features listens on all channels, but feature ABC should exclude the admin-client and feature XYZ should only listen on my VIP-group _(id=8)_, my config would look like this:
+For example, i want that all my features listens on all channels except channel 4 and 6, feature ABC should exclude the admin-client and feature XYZ should only listen on my VIP-group _(id=8)_, my config would look like this:
 
 ```yaml
 # [...]
 
 Base:
   channel_whitelist: []
-  channel_blacklist: []
+  channel_blacklist: [4, 6]
   group_whitelist: []
   group_blacklist: []
   client_whitelist: []
@@ -48,16 +48,6 @@ channel_whitelist: [5, 8, 12, 16]
 channel_blacklist: [1, 5, 12]
 ```
 Because that's dumb ... but __ts3observer__ will warn you about this ;)
-
-The complete set of white- and blacklist notations is here:
-```yaml
-channel_whitelist: []
-channel_blacklist: []
-cgroup_whitelist: []
-group_blacklist: []
-client_whitelist: []
-client_blacklist: []
-```
 
 # UsernameBlacklist
 
