@@ -49,6 +49,7 @@ channel_blacklist: [1, 5, 12]
 ```
 Because that's dumb ... but __ts3observer__ will warn you about this ;)
 
+Now we come to the specific features
 # UsernameBlacklist
 
 # IdleManagement
