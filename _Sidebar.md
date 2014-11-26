@@ -1,5 +1,5 @@
 * [Home](https://github.com/HWDexperte/ts3observer/wiki)
-  * [Installation](https://github.com/HWDexperte/ts3observer/wiki/Installation)
-  * [Configuration](https://github.com/HWDexperte/ts3observer/wiki/Configuration)
-  * [Usage](https://github.com/HWDexperte/ts3observer/wiki/Usage)
+  * [Installation](https://github.com/HWDexperte/ts3observer/wiki#installation)
+  * [Configuration](https://github.com/HWDexperte/ts3observer/wiki#configuration)
+  * [Usage](https://github.com/HWDexperte/ts3observer/wiki#usage)
 * [Features](https://github.com/HWDexperte/ts3observer/wiki/Features)
