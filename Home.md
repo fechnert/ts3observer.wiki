@@ -26,7 +26,7 @@ You configure this tool as simple as you make a sandwich. Because it's yaml! _Ya
 
 Okay seriously, the config is really clear.
 
-##### The Header
+#### The Header
 ```yaml
 global:
   telnet:
@@ -37,7 +37,17 @@ global:
     serv: 1
 ```
 
-##### The Features
+The global section is the essential part to configure some connection informations or other stuff.
+
+* In the __telnet__ subsection, you specify the stuff for the TeamSpeak3 server query.
+  * __host__: hostname or domain of the server
+  * __port__: port your queryserver listen on
+  * __user__: username of a user with serverquery admin right
+  * __pass__: query password of this user
+  * __serv__: number of virtual server you wish to observe
+
+
+#### The Features
 ```yaml
 features:
   UsernameBlacklist:
