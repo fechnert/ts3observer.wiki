@@ -6,7 +6,18 @@ Features work and think independent of each other, can be enabled or disabled in
 
 #### Configuration
 
-Every Feature has the same configuration header. For example, i'll use the [UsernameBlacklist]-Feature
+Every Feature has the same configuration header. For example, i'll use the [UsernameBlacklist]-Feature:
+```yaml
+UsernameBlacklist:
+  enable: True
+
+  channel-whitelist: []
+  channel-blacklist: []
+  client-whitelist: []
+  client-blacklist: []
+
+  # [...]
+```
 
 # UsernameBlacklist
 
