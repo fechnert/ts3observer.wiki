@@ -36,6 +36,13 @@ group_whitelist: [2]
 client_blacklist:
   - 32alCpTpCG74h0qDBtqynHuf69L=
 ```
+But what you __can't__ do is to specify a white- and blacklist for the same subject, like this:
+```yaml
+# [...]
+channel_whitelist: [5, 8, 12, 16]
+channel_blacklist: [1, 5, 12]
+```
+Because that's dump ... but __ts3observer__ will warn you about this ;)
 
 # UsernameBlacklist
 
