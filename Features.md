@@ -44,6 +44,16 @@ channel_blacklist: [1, 5, 12]
 ```
 Because that's dump ... but __ts3observer__ will warn you about this ;)
 
+The complete set of white- and blacklist notations is here:
+```yaml
+channel_whitelist: []
+channel_blacklist: []
+cgroup_whitelist: []
+group_blacklist: []
+client_whitelist: []
+client_blacklist: []
+```
+
 # UsernameBlacklist
 
 # IdleManagement
