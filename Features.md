@@ -18,7 +18,8 @@ UsernameBlacklist:
 
   # [...]
 ```
-__enable:__ (bool)
+The __enable__ value is used to enable or disable the Feature.  
+Disabled Features are ignored and won't even be imported.
 
 # UsernameBlacklist
 
