@@ -3,3 +3,6 @@
   * [Configuration](https://github.com/HWDexperte/ts3observer/wiki#configuration)
   * [Usage](https://github.com/HWDexperte/ts3observer/wiki#usage)
 * [Features](https://github.com/HWDexperte/ts3observer/wiki/Features)
+  * [UsernameBlacklist](https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist)
+  * [IdleManagement](https://github.com/HWDexperte/ts3observer/wiki/Features#idlemanagement)
+  * [MusicbotDetect](https://github.com/HWDexperte/ts3observer/wiki/Features#musicbotdetect)
