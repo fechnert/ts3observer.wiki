@@ -29,7 +29,6 @@ For example, i want the Feature to affect the channels 18, 12 and 45, but exclud
 UsernameBlacklist:
   enable: True
 
-
   channel-whitelist: [18, 12, 45]
   client-blacklist:
     - 0walCpTpCG74d0qDBtEyn5PMKpI=
