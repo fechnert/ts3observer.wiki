@@ -1,6 +1,6 @@
 # About Features
 
-What are features blah blah blah ...
+Every task the __ts3observer__ can/should do, is encapsulated in Features.
 
 #### Configuration
 
