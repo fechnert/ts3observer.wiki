@@ -1,7 +1,13 @@
-About all Features
+# About Features
 
-# Feature 1
+What are features blah blah blah ...
 
-# Feature 2
+#### Configuration
 
-# Feature 3
+About the config part every feature have blah blah ...
+
+# UsernameBlacklist
+
+# IdleManagement
+
+# MusicbotDetect
