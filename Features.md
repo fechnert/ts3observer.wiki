@@ -13,3 +13,6 @@ Every Feature has the same configuration header. For example, i'll use the [User
 # IdleManagement
 
 # MusicbotDetect
+
+
+[UsernameBlacklist]:https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist
