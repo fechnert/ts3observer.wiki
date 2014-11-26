@@ -50,11 +50,11 @@ The global section is the essential part to configure some connection informatio
 #### The Features
 ```yaml
 features:
+  Base:
+    # [...]
   UsernameBlacklist:
     # [...]
   IdleManagement:
-    # [...]
-  MusicbotDetect:
     # [...]
 ```
 I don't want to explain the configuration of features here a lot.  
