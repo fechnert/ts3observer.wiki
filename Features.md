@@ -42,7 +42,7 @@ But what you __can't__ do is to specify a white- and blacklist for the same subj
 channel_whitelist: [5, 8, 12, 16]
 channel_blacklist: [1, 5, 12]
 ```
-Because that's dump ... but __ts3observer__ will warn you about this ;)
+Because that's dumb ... but __ts3observer__ will warn you about this ;)
 
 The complete set of white- and blacklist notations is here:
 ```yaml
