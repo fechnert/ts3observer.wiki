@@ -8,7 +8,7 @@ This tool's target is to observe your TeamSpeak3-Server and manage Clients and C
 
 The Tool is currently tested on linux _([Debian 7] and [Ubuntu 14.04] or higher)_. Windows isn't a subject yet ...
 
-The Installation is really simple, you don't do this.  
+The Installation is really simple, you don't need a installation.  
 Once you pulled the Project, you can simply run the `run.py` file with python or direct as bash.
 ```sh
 python run.py
@@ -41,17 +41,16 @@ global:
 ```yaml
 features:
   UsernameBlacklist:
-    enable: True
     # [...]
   IdleManagement:
-    enable: True
     # [...]
   MusicbotDetect:
-    enable: True
     # [...]
 ```
 I don't want to explain the configuration of features here a lot.  
-Every [Feature]
+Every [Feature] have the same header, the toggle to enable it and the white- and blacklist part for users and channels.
+
+After that, the feature-specific configuration starts. To read more about this, continure __here__.
 
 
 # Usage
