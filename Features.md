@@ -6,7 +6,7 @@ Features work and think independent of each other, can be enabled or disabled in
 
 #### Configuration
 
-About the config part every feature has blah blah ...
+Every Feature has the same configuration header. For example, i'll use the [UsernameBlacklist]-Feature
 
 # UsernameBlacklist
 
