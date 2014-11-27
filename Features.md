@@ -11,35 +11,40 @@ To configure features to only affect a list of channels, or on the other way, ex
 
 To define global rules, all features inherit from a __Base__-Feature. This Feature __must__ have the complete set of rules defined, empty or not. All other features __can__ overwrite specific rules.
 
-For example, i want that all my features listens on all channels except channel 4 and 6, feature ABC should exclude the admin-client and feature XYZ should only listen on my VIP-group _(id=8)_, my config would look like this:
+For example, i want that all my features listens on all channels except channel 4 and 6, feature ABC should exclude the admin-client and a friend and feature XYZ should only listen on my VIP-group _(id=8)_, my config would look like this:
 
 ```yaml
 # [...]
 
 Base:
-  channel_whitelist: []
-  channel_blacklist: [4, 6]
-  group_whitelist: []
-  group_blacklist: []
-  client_whitelist: []
-  client_blacklist: []
+  rules:
+    channel_whitelist: []
+    channel_blacklist: [4, 6]
+    group_whitelist: []
+    group_blacklist: []
+    client_whitelist: []
+    client_blacklist: []
 
 ABC:
   enable: True
-  client_blacklist:
-    - 0walCpTpCG74d0qDBtEyn5PMKpI=
+  rules:
+    client_blacklist:
+      - 0walCpTpCG74d0qDBtEyn5PMKpI=
+      - 86HJg12nkL6512BJj24jkamnaOk=
 
 XYZ:
   enable: True
-  group_whitelist: [8]
+  rules:
+    group_whitelist: [8]
 ```
 Or i wish to only affect my guest-group _(id=2)_ but exclude a special friend:
 ```yaml
 ABC:
   enable: True
-  group_whitelist: [2]
-  client_blacklist:
-    - 32alCpTpCG74h0qDBtqynHuf69L=
+  rules:
+    group_whitelist: [2]
+    client_blacklist:
+      - 32alCpTpCG74h0qDBtqynHuf69L=
 ```
 But what you __can't__ do is to specify a white- and blacklist for the same subject __in the same feature__, like this:
 ```yaml
