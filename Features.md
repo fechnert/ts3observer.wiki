@@ -50,7 +50,10 @@ channel_blacklist: [1, 5, 12]
 Because that's dumb ... but __ts3observer__ will warn you about this ;)
 
 Now we come to the specific features
+
 # UsernameBlacklist
+
+If you want to treat clients with a unwanted username a special way, this feature is for you. It allows you to specify a list of [Regular Expressions] to execute actions on all matched clients.
 
 # IdleManagement
 
@@ -58,3 +61,4 @@ Now we come to the specific features
 
 
 [UsernameBlacklist]:https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist
+[Regular Expressions]:http://en.wikipedia.org/wiki/Regular_expression
