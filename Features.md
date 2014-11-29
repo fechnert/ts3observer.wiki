@@ -2,16 +2,16 @@
 
 Every task the __ts3observer__ can/should do, is encapsulated in Features.
 
-Features work and think independent of each other, can be enabled or disabled independent and __can__ have unique white- and blacklist configurations.
+Features work and think independent of each other, can be enabled or disabled independently and __can__ have unique white- and blacklist configurations.
 
 #### Global feature configuration
 
-As i mentioned before, Features can manage clients, groups __and/or__ channels.  
-To configure features to only affect a list of channels, or on the other way, exclude some channels or clients or groups etc. from being affected, feature has a white- and blacklist part.
+As I mentioned before, Features can manage clients, groups __and/or__ channels.  
+To configure features to only affect a list of channels or exclude some channels, clients or groups from being affected, every feature has a white- and blacklist part.
 
 To define global rules, all features inherit from a __Base__-Feature. This Feature __must__ have the complete set of rules defined, empty or not. All other features __can__ overwrite specific rules.
 
-For example, i want that all my features listens on all channels except channel 4 and 6, feature ABC should exclude the admin-client and a friend and feature XYZ should only listen on my VIP-group _(id=8)_, my config would look like this:
+For example, if I want all my features to listen on all channels except channel 4 and 6, feature ABC to exclude the admin-client and a friend and feature XYZ to only listen on my VIP-group _(id=8)_, my config would look like this:
 
 ```yaml
 # [...]
@@ -37,7 +37,7 @@ XYZ:
   rules:
     group_whitelist: [8]
 ```
-Or i wish to only affect my guest-group _(id=2)_ but exclude a special friend:
+Or if I wish to only affect my guest-group _(id=2)_ but exclude a special friend:
 ```yaml
 ABC:
   enable: True
@@ -46,18 +46,18 @@ ABC:
     client_blacklist:
       - 32alCpTpCG74h0qDBtqynHuf69L=
 ```
-But what you __can't__ do is to specify a white- and blacklist for the same subject __in the same feature__, like this:
+But what you __can't__ do is specify a white- and blacklist for the same subject __in the same feature__, like this:
 ```yaml
 # [...]
 channel_whitelist: [5, 8, 12, 16]
 channel_blacklist: [1, 5, 12]
 ```
-Because that's dumb ... but __ts3observer__ will warn you about this ;)
+__ts3observer__ will warn you about this ;)
 
 # The Features
 ## UsernameBlacklist
 
-If you want to treat clients with a unwanted username a special way, this feature is for you. It allows you to specify a list of [Regular Expressions] to execute actions on all matched clients.
+If you want to treat clients with an unwanted username in a special way, this feature is for you. It allows you to specify a list of [Regular Expressions] to execute actions on all matched clients.
 
 ## OnAway
 
