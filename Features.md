@@ -63,6 +63,16 @@ Now you know about how to build conditions to treat users. To actually treat the
 * Move
 * Ban
 
+The structure in the configuration looks like this:
+
+```yaml
+FeatureXY:
+  enable: True
+  execute:
+    action: move
+    # Additional action attributes
+```
+
 # The Features
 ## UsernameBlacklist
 
