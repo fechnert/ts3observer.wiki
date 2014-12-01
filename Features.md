@@ -63,13 +63,13 @@ Now you know about how to build conditions to treat users. To actually treat the
   * __reasonid__: kick a client from channel or from server  
 _4_: Kick the client from his current channel into the default channel  
 _5_: Kick the client from the server
-  * __reason__:
+  * __reason__: kickreason as string (maxlength: 80 chars)
 * __move__
-  * __to__:
-  * __move_back__:
+  * __to__: ChannelID (cid) to move to
+  * __move_back__: boolean, should client moved back if contidions doesn't match
 * __ban__
-  * __time__:
-  * __reason__:
+  * __time__: time to ban for. leave this empty for perm-ban
+  * __reason__: ban reason as string (maxlength: 80 chars)
 
 
 # The Features
