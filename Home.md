@@ -27,6 +27,7 @@ You configure this tool using yaml! _Yay_
 #### The Header
 ```yaml
 global:
+  work_interval: 1
   telnet:
     host: localhost
     port: 10011
@@ -37,6 +38,7 @@ global:
 
 The global section is the essential part to configure connection information and other global settings.
 
+* __work_interval__ define the cycle in seconds.
 * In the __telnet__ subsection, you specify the settings for the TeamSpeak3 server query.
   * __host__: hostname or domain of the server
   * __port__: port your queryserver listens on
