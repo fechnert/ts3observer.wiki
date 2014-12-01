@@ -3,6 +3,7 @@
   * [Configuration](https://github.com/HWDexperte/ts3observer/wiki#configuration)
   * [Usage](https://github.com/HWDexperte/ts3observer/wiki#usage)
 * [Features](https://github.com/HWDexperte/ts3observer/wiki/Features)
+  * [Global feature configuration](https://github.com/HWDexperte/ts3observer/wiki/Features#global-feature-configuration)
   * [UsernameBlacklist](https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist)
   * [OnAway](https://github.com/HWDexperte/ts3observer/wiki/Features#onaway)
   * [OnIdle](https://github.com/HWDexperte/ts3observer/wiki/Features#onidle)
