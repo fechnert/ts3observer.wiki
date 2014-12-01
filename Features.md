@@ -4,7 +4,8 @@ Every task the __ts3observer__ can/should do, is encapsulated in Features.
 
 Features work and think independent of each other, can be enabled or disabled independently and __can__ have unique white- and blacklist configurations.
 
-#### Global feature configuration
+### Global feature configuration
+#### Conditions
 
 As I mentioned before, Features can manage clients, groups __and/or__ channels.  
 To configure features to only affect a list of channels or exclude some channels, clients or groups from being affected, every feature has a white- and blacklist part.
@@ -53,6 +54,14 @@ channel_whitelist: [5, 8, 12, 16]
 channel_blacklist: [1, 5, 12]
 ```
 __ts3observer__ will warn you about this ;)
+
+#### Actions
+
+Now you know about how to build conditions to treat users. To actually treat them as you want, you need actions. You can use this actions:
+
+* Kick
+* Move
+* Ban
 
 # The Features
 ## UsernameBlacklist
