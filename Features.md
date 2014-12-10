@@ -83,7 +83,7 @@ If you want to treat clients with an unwanted username in a special way, this fe
 
 ## OnMute
 
-# OnDeaf
+## OnDeaf
 
 [UsernameBlacklist]:https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist
 [Regular Expressions]:http://en.wikipedia.org/wiki/Regular_expression
