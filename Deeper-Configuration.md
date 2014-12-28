@@ -19,10 +19,10 @@ Kick a player from channel or server with specific kick message
 
 Ban a player for a given time and a given reason from server
 
-| Parameter | Values | Description |
-|---|---|---|
-| time | | `int` seconds to ban for |
-| reason | | `str` Ban message |
+| Parameter | Type | Values | Description |
+|---|---|---|---|
+| time | Int | | Seconds to ban for |
+| reason | Str | | Ban message |
 
 ### Move
 
