@@ -49,6 +49,6 @@ Send a cxhet message to client, channel or virtual server
 |---|---|---|---|
 | targetmode | Int | 1 <br> 2 <br> 3 | Send to client <br> Send to channel <br> Send to server |
 | target | Int | `clid` <br> `cid` <br> `vid` | clid of client <br> cid of channel <br> vid of server |
-| message  Str | | The Message to send |
+| message | Str | | The Message to send |
 
 ### Notify
