@@ -59,6 +59,13 @@ __ts3observer__ will warn you about this ;)
 
 Now you know about how to build conditions to treat users. To actually treat them as you want, you need actions. Every action has different needed attributes to work properly. For a short overview about every available action and it's attributes, look here:
 
+##### Kick
+Used to kick a client.
+
+| Parameter name | Allowed values | Description |
+|----------------|----------------|-------------|
+| reasonid       | 4 or 5         | Kick client from current channel (4) or from server (5) |
+
 * __kick__
   * __reasonid__: kick a client from channel or from server  
 _4_: Kick the client from his current channel into the default channel  
