@@ -1,33 +1,23 @@
-# Deeper configuration
+# About Deeper configuration
+
+To explain how some parts of the configuration works, we added some fully-config styled wiki about every part
 
 # Actions
 
-To explain Actions a bit more, this wiki page was added. Here we will explain how actions work and how they needed to be configured.
+This example is not runnable. You can't (currently) set multiple actions for one Feature, but to reduce lines, it's done here.
 
-## Kick
+We will show all actions with needed parameters and explanation
 
-Kick a client from server or channel
+```yaml
+Feature:
+  enable: True
+  execute:
+    s_delay: 10       # Add a 10 second delay for action
 
-Parameters:
-
-* 
-
-## Ban
-
-Ban a client for a specific time
-
-## Move
-
-Move a client to specific channel
-
-## Poke
-
-Poke a client
-
-## Chat
-
-Send a textmessage to client, channel or virtual server
-
-## Notify
-
-Send a textmessage to linked player
+    # Kick action
+    action: kick
+    reasonid: 4       # Kick from channel
+              5       # Kick from server
+    reason: "Kicked"  # Message send to client if kicked
+    
+```
