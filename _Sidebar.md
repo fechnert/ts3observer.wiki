@@ -12,4 +12,4 @@
   * [OnMute](https://github.com/HWDexperte/ts3observer/wiki/Features#onmute)
   * [OnDeaf](https://github.com/HWDexperte/ts3observer/wiki/Features#ondeaf)
 * [Deeper Configuration](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration)
-  * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Actions)
+  * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#actions)
