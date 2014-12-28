@@ -43,7 +43,7 @@ Poke linked client
 
 ### Chat
 
-Send a cxhet message to client, channel or virtual server
+Send a chat message to client, channel or virtual server
 
 | Parameter | Type | Values | Description |
 |---|---|---|---|
@@ -52,3 +52,9 @@ Send a cxhet message to client, channel or virtual server
 | message | Str | | The Message to send |
 
 ### Notify
+
+Send a textmessage to linked client
+
+| Parameter | Type | Values | Description |
+|---|---|---|---|
+| message | Str | | The Message to send |
