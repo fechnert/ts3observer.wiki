@@ -62,14 +62,14 @@ __ts3observer__ will warn you about this ;)
 
 Now you know about how to build conditions to treat users. To actually treat them as you want, you need actions. Every action has different needed attributes to work properly. For a short overview about every available action and it's attributes, look here:
 
-| Name        | Parameters     | Description |
-|-------------|----------------|-------------|
-| kick <br>   | reasonid <br> reason | Kick a client |
-| ban  <br>   | time <br> reason | Ban a client |
-| move <br>   | to <br> move_back | Move a client |
-| poke <br>   | message           | poke a client |
-| chat <br>   | targetmode <br> target <br> message | send a text message to client / channel / server |
-| notify <br> | message           | send a message to user |
+| Name          | Parameters     | Description |
+|---------------|----------------|-------------|
+| [kick] <br>   | reasonid <br> reason | Kick a client |
+| [ban]  <br>   | time <br> reason | Ban a client |
+| [move] <br>   | to <br> move_back | Move a client |
+| [poke] <br>   | message           | poke a client |
+| [chat] <br>   | targetmode <br> target <br> message | send a text message to client / channel / server |
+| [notify] <br> | message           | send a message to user |
 
 For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#actions)
 
@@ -88,3 +88,9 @@ If you want to treat clients with an unwanted username in a special way, this fe
 
 [UsernameBlacklist]:https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist
 [Regular Expressions]:http://en.wikipedia.org/wiki/Regular_expression
+[kick]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#kick
+[ban]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#ban
+[move]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#move
+[poke]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#poke
+[chat]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#chat
+[notify]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#notify
