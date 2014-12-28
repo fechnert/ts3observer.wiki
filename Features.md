@@ -5,6 +5,9 @@ Every task the __ts3observer__ can/should do, is encapsulated in Features.
 Features work and think independent of each other, can be enabled or disabled independently and __can__ have unique white- and blacklist configurations.
 
 ### Global feature configuration
+
+Every feature have this Base configuration available. The additional configuration for features is mentioned in the feature itself.
+
 #### Selectors
 
 As I mentioned before, Features can manage clients, groups __and/or__ channels.  
