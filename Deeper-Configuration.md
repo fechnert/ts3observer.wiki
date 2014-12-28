@@ -28,17 +28,27 @@ Ban a player for a given time and a given reason from server
 
 Move a player to given channel and move back if needed
 
-| Parameter | Values | Description |
-|---|---|---|
-| to | | `int` `cid` of target channel |
-| move_back | | `bool` shoule move back? |
+| Parameter | Type | Values | Description |
+|---|---|---|---|
+| to | Int | | `cid` of target channel |
+| move_back | Bool | | Should move back? |
 
 ### Poke
 
 Poke linked client
 
-| Parameter | Values | Description |
-|---|---|---|
+| Parameter | Type | Values | Description |
+|---|---|---|---|
+| message | Str | | Message of poke |
 
 ### Chat
+
+Send a cxhet message to client, channel or virtual server
+
+| Parameter | Type | Values | Description |
+|---|---|---|---|
+| targetmode | Int | 1 <br> 2 <br> 3 | Send to client <br> Send to channel <br> Send to server |
+| target | Int | `clid` <br> `cid` <br> `vid` | clid of client <br> cid of channel <br> vid of server |
+| message  Str | | The Message to send |
+
 ### Notify
