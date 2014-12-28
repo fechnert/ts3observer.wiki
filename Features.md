@@ -62,14 +62,51 @@ __ts3observer__ will warn you about this ;)
 
 Now you know about how to build conditions to treat users. To actually treat them as you want, you need actions. Every action has different needed attributes to work properly. For a short overview about every available action and it's attributes, look here:
 
-| Name           | Parameters     | Description |
-|----------------|----------------|-------------|
-| kick           | reasonid <br> reason | Kick a client |
-| ban            | time <br> reason | Ban a client |
-| move           | to <br> move_back | Move a client |
-| poke           | message           | poke a client |
-| chat           | targetmode <br> target <br> message | send a text message to client / channel / server |
-| notify         | message           | send a message to user |
+##### kick
+
+Kick a player from channel or server with specific kick message
+
+| Parameter | Values | Description |
+|---|---|---|
+| reasonid  | 4 <br> 5 | `int` Kick from channel <br> Kick from Server |
+| reason | | `str` Message to show at kick |
+
+##### ban
+
+Ban a player for a given time and a given reason from server
+
+| Parameter | Values | Description |
+|---|---|---|
+| time | | `int` seconds to ban for |
+| reason | | `str` Ban message |
+
+##### move
+
+Move a player to given channel and move back if needed
+
+| Parameter | Values | Description |
+|---|---|---|
+| to | | `int` `cid` of target channel |
+| move_back | | `bool` shoule move back? |
+
+##### poke
+
+Poke linked client
+
+| Parameter | Values | Description |
+|---|---|---|
+
+##### chat
+##### notify
+
+| Name        | Parameters     | Description |
+|-------------|----------------|-------------|
+| kick <br>   | reasonid <br> reason | Kick a client |
+| ban  <br>   | time <br> reason | Ban a client |
+| move <br>   | to <br> move_back | Move a client |
+| poke <br>   | message           | poke a client |
+| chat <br>   | targetmode <br> target <br> message | send a text message to client / channel / server |
+| notify <br> | message           | send a message to user |
 
 For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts3observer/wiki/Actions)
 
