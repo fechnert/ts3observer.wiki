@@ -10,10 +10,10 @@ Esplain the configuration of actions
 
 Kick a player from channel or server with specific kick message
 
-| Parameter | Values | Description |
-|---|---|---|
-| reasonid  | 4 <br> 5 | `int` Kick from channel <br> Kick from Server |
-| reason | | `str` Message to show at kick |
+| Parameter | Type | Values | Description |
+|---|---|---|--->
+| reasonid  | Int | 4 <br> 5 | Kick from channel <br> Kick from Server |
+| reason | Str | | Message to show at kick |
 
 ### Ban
 
