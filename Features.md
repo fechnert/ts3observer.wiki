@@ -64,8 +64,7 @@ Now you know about how to build conditions to treat users. To actually treat the
 
 | Name           | Parameters     | Description |
 |----------------|----------------|-------------|
-| kick           | reasonid       | Kick a client |
-|                | lol            |               |
+| kick           | reasonid <br> reason      | Kick a client |
 
 * __kick__
   * __reasonid__: kick a client from channel or from server  
