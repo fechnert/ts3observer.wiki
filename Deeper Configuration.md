@@ -1,3 +1,5 @@
+# Deeper configuration
+
 # Actions
 
 To explain Actions a bit more, this wiki page was added. Here we will explain how actions work and how they needed to be configured.
@@ -5,6 +7,10 @@ To explain Actions a bit more, this wiki page was added. Here we will explain ho
 ## Kick
 
 Kick a client from server or channel
+
+Parameters:
+
+* 
 
 ## Ban
 
