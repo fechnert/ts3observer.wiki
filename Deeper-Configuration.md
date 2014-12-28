@@ -11,7 +11,7 @@ Esplain the configuration of actions
 Kick a player from channel or server with specific kick message
 
 | Parameter | Type | Values | Description |
-|---|---|---|--->
+|---|---|---|---|
 | reasonid  | Int | 4 <br> 5 | Kick from channel <br> Kick from Server |
 | reason | Str | | Message to show at kick |
 
