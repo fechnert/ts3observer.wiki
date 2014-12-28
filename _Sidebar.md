@@ -11,5 +11,5 @@
   * [OnIdle](https://github.com/HWDexperte/ts3observer/wiki/Features#onidle)
   * [OnMute](https://github.com/HWDexperte/ts3observer/wiki/Features#onmute)
   * [OnDeaf](https://github.com/HWDexperte/ts3observer/wiki/Features#ondeaf)
-* Deeper Configuration
+* **Deeper Configuration**
   * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Actions)
