@@ -71,7 +71,7 @@ Now you know about how to build conditions to treat users. To actually treat the
 | chat <br>   | targetmode <br> target <br> message | send a text message to client / channel / server |
 | notify <br> | message           | send a message to user |
 
-For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts3observer/wiki/Actions)
+For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#actions)
 
 # The Features
 ## UsernameBlacklist
