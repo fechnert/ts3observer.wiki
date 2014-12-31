@@ -78,9 +78,13 @@ For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts
 
 If you want to treat clients with an unwanted username in a special way, this feature is for you. It allows you to specify a list of [Regular Expressions] to execute actions on all matched clients.
 
+(Triggers if RegEx matches)
+
 ## MusicbotDetection
 
-You need to notify a client if they're talking for 15 minutes straight (Like musicbots, because i've never met a person which talks with "*Continuous TRansmission*")? Then this Feature is for you!
+You need to notify a client if they're talking for 15 minutes straight (Like musicbots, because i've never met a person which talks with "*Continuous Transmission*")? Then this Feature is for you!
+
+(Triggers if `client_idle_time` < 500)
 
 ## OnAway
 
