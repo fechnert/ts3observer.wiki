@@ -78,7 +78,7 @@ For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts
 
 If you want to treat clients with an unwanted username in a special way, this feature is for you. It allows you to specify a list of [Regular Expressions] to execute actions on all matched clients.
 
-(Triggers if RegEx matches)
+(Triggers if configured RegEx matches with `client_nickname`)
 
 ## MusicbotDetection
 
@@ -88,11 +88,19 @@ You need to notify a client if they're talking for 15 minutes straight (Like mus
 
 ## OnAway
 
+(Triggers if `client_away` == 1)
+
 ## OnIdle
+
+(Triggers if `client_idle_time > 1500)
 
 ## OnMute
 
+(Triggers if `client_input_muted` == 1)
+
 ## OnDeaf
+
+(Triggers if `client_output_muted` == 1)
 
 [UsernameBlacklist]:https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist
 [Regular Expressions]:http://en.wikipedia.org/wiki/Regular_expression
