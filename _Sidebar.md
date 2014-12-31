@@ -7,6 +7,7 @@
     * [Selectors](https://github.com/HWDexperte/ts3observer/wiki/Features#selectors)
     * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Features#actions)
   * [UsernameBlacklist](https://github.com/HWDexperte/ts3observer/wiki/Features#usernameblacklist)
+  * [MusicbotDetection](https://github.com/HWDexperte/ts3observer/wiki/Features#musicbotdetection)
   * [OnAway](https://github.com/HWDexperte/ts3observer/wiki/Features#onaway)
   * [OnIdle](https://github.com/HWDexperte/ts3observer/wiki/Features#onidle)
   * [OnMute](https://github.com/HWDexperte/ts3observer/wiki/Features#onmute)
