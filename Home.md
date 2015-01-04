@@ -46,6 +46,8 @@ The global section is the essential part to configure connection information and
   * __pass__: query password of this user
   * __serv__: number of virtual servers you wish to observe
 
+> It's recommended to run *ts3observer* locally (on the server where the teamspeak-server is running). Otherwise you should add the hostaddress of this tool  to the `host_whitelist`
+
 
 #### The Features
 ```yaml
