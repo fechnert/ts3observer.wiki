@@ -62,14 +62,17 @@ __ts3observer__ will warn you about this ;)
 
 Now you know about how to build conditions to treat users. To actually treat them as you want, you need actions. Every action has different needed attributes to work properly. For a short overview about every available action and it's attributes, look here:
 
-| Name          | Parameters     | Description |
-|---------------|----------------|-------------|
-| [kick] <br>   | reasonid <br> reason | Kick a client |
-| [ban]  <br>   | time <br> reason | Ban a client |
-| [move] <br>   | to <br> move_back | Move a client |
-| [poke] <br>   | message           | poke a client |
-| [chat] <br>   | targetmode <br> target <br> message | send a text message to client / channel / server |
-| [notify] <br> | message           | send a message to user |
+| Name        | Parameters     | Description |
+|-------------|----------------|-------------|
+| [kick]      | reasonid <br> reason | Kick a client |
+| [ban]       | time <br> reason | Ban a client |
+| [move]      | to <br> move_back | Move a client |
+| [poke]      | message           | poke a client |
+| [chat]      | targetmode <br> target <br> message | send a text message to client / channel / server |
+| [notify]    | message           | send a message to user |
+| [group_set] | sgid | Set the servergroup(s) of a client |
+| [group_add] | sgid | Add a client to a servergroup |
+| [group_del] | sgid | Delete a client from a servergroup |
 
 For a deeper explanation of actions look [here](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#actions)
 
@@ -110,3 +113,6 @@ You need to notify a client if they're talking for 15 minutes straight (Like mus
 [poke]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#poke
 [chat]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#chat
 [notify]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#notify
+[group_set]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#group_set
+[group_add]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#group_add
+[group_del]:https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#group_del
