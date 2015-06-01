@@ -1,6 +1,8 @@
 # About
 
-Aloha, now that you are reading this, i think you'd like to know more about __ts3observer__.
+Aloha, now 
+that you
+are _reading_ this, i think you'd like to know more about __ts3observer__.
 
 This tool's target is to observe your TeamSpeak3 server and manage clients, groups and channels the way you wish.
 
