@@ -1,8 +1,6 @@
 # About
 
-Aloha, now 
-that you
-are _reading_ this, i think you'd like to know more about __ts3observer__.
+Aloha, now that you are reading this, i think you'd like to know more about the __ts3observer__.
 
 This tool's target is to observe your TeamSpeak3 server and manage clients, groups and channels the way you wish.
 
@@ -10,14 +8,15 @@ This tool's target is to observe your TeamSpeak3 server and manage clients, grou
 
 The tool is currently tested on linux _([Debian 7] and [Ubuntu 14.04] or higher)_. Windows has not been tested yet.
 
-The Installation is really simple, all you do is pull the project and run the `run.py` file with python or directly from bash.
+The Installation is really simple, all you do is pull the project, install some dependencies, configure the config skeleton and run the `ts3observer.py` file with python or directly from bash.
 
 ```sh
+git pull 
 python run.py
 # or
 ./run.py
 ```
-To update ts3observer, just pull again
+To update ts3observer, just pull again. All your local configuration files will be ignored by git. But make sure that new config entries will be updated ;)
 ```sh
 git pull origin master
 ```
