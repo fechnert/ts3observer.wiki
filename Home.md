@@ -13,7 +13,7 @@ The Installation is really simple, all you do is pull the project, install some 
 ```sh
 git pull https://github.com/HWDexperte/ts3observer.git
 cp conf/ts3observer.yml.skel conf/ts3observer.yml
-vi ts3observer.yml # Edit this file to your needs
+vi conf/ts3observer.yml # Edit this file to your needs
 
 python ts3observer.py run
 # or
