@@ -7,8 +7,12 @@ Plugins work and think independent of each other, can be enabled or disabled ind
 # Shipped Plugins
 ## IdleMover
 
-### Purpose
+Used to move idling clients automatically to one AFK channel
 
 ## Authenticater
 
+Used to give clients specific servergroups via an database
+
 ## BotDetecter
+
+Used to force unwanted music streamers into Push-To-Talk mode
