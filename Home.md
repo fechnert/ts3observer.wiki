@@ -38,6 +38,26 @@ You MUST completely configure this file to ensure that the ts3observer works lik
 
 # Usage
 
+The usage of the tool is explained quickly. Simply type `./ts3observer.py -h` and you'll get an up-to-date help of all command line arguments like this:
+
+```bash
+me@localhost:~/ts3observer$ ./ts3observer.py -h
+usage: ts3observer.py [-h] [-v] [-q] [-g] [-d] {utils,run,version} ...
+
+positional arguments:
+  {utils,run,version}
+    utils              Need some help?
+    run                Run the ts3observer
+    version            Shows the ts3observer version
+
+optional arguments:
+  -h, --help           show this help message and exit
+  -v, --verbose        Increase verbosity for debugging purpose
+  -q, --quiet          Only show messaged if there is an critical Exception
+  -g, --graphical      Run the ts3observer as Gui
+  -d, --dev            Run in developer modus
+```
+
 [Debian 7]:http://www.debian.org/
 [Ubuntu 14.04]:http://www.ubuntu.com/
 [Feature]:https://github.com/HWDexperte/ts3observer/wiki/Features
