@@ -2,7 +2,7 @@
   * [Installation](https://github.com/HWDexperte/ts3observer/wiki#installation)
   * [Configuration](https://github.com/HWDexperte/ts3observer/wiki#configuration)
   * [Usage](https://github.com/HWDexperte/ts3observer/wiki#usage)
-* [Features](https://github.com/HWDexperte/ts3observer/wiki/Features)
+* [PlugIns](https://github.com/HWDexperte/ts3observer/wiki/Features)
   * [Configuration](https://github.com/HWDexperte/ts3observer/wiki/Features#global-feature-configuration)
     * [Selectors](https://github.com/HWDexperte/ts3observer/wiki/Features#selectors)
     * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Features#actions)
