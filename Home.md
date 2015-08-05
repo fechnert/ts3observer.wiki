@@ -40,7 +40,7 @@ After you have run the ts3observer once, it will stop and tell you that he have 
 
 If you want to cinfigure a plugin itself, simply go to the plugin named configuration file in the `conf/` folder.
 
-You can find a complete list of shipped plugins and their configuration right here
+You can find a complete list of shipped plugins and their configuration right [here](https://github.com/HWDexperte/ts3observer/wiki/Plugins).
 # Usage
 
 The usage of the tool is explained quickly. Simply type `./ts3observer.py -h` and you'll get an up-to-date help of all command line arguments like this:
