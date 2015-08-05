@@ -36,6 +36,11 @@ You MUST completely configure this file to ensure that the ts3observer works lik
 
 > It's recommended to run *ts3observer* locally (on the server where the teamspeak-server is running). Otherwise you should add the hostaddress of this tool to teamspeaks `query_ip_whitelist.txt`
 
+After you have run the ts3observer once, it will stop and tell you that he have found new Plugins. Now you can go to `conf/ts3observer.yaml` ans en-/disable Plugins.
+
+If you want to cinfigure a plugin itself, simply go to the plugin named configuration file in the `conf/` folder.
+
+You can find a complete list of shipped plugins and their configuration right here
 # Usage
 
 The usage of the tool is explained quickly. Simply type `./ts3observer.py -h` and you'll get an up-to-date help of all command line arguments like this:
