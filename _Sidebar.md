@@ -3,5 +3,3 @@
   * [Configuration](https://github.com/HWDexperte/ts3observer/wiki#configuration)
   * [Usage](https://github.com/HWDexperte/ts3observer/wiki#usage)
 * [Plugins](https://github.com/HWDexperte/ts3observer/wiki/Plugins)
-* [Deeper Configuration](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration)
-  * [Actions](https://github.com/HWDexperte/ts3observer/wiki/Deeper-Configuration#actions)
