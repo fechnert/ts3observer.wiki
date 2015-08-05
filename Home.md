@@ -58,6 +58,41 @@ optional arguments:
   -d, --dev            Run in developer modus
 ```
 
+The ts3observer comes with a hand full of tools to speed up the configuration step. For example, you'll need to configure some channel-id's or servergroup-id's. But won't find these id's in your teamspeak client. That's why the ts3observer utils exists.
+
+You can get a full list of all your servergroups or channels with the utils.
+
+```bash
+me@localhost:~/ts3observer$ ./ts3observer.py utils -h
+usage: ts3observer.py utils [-h] {servergrouplist,channellist,clientlist} ...
+
+positional arguments:
+  {servergrouplist,channellist,clientlist}
+    servergrouplist     List all servergroups
+    channellist         List all channels
+    clientlist          List all connected clients
+
+me@localhost:~/ts3observer$ ./ts3observer.py utils servergrouplist
+Connecting ...
+----------------------------------------------------
+  sgid   name                 type          sortid  
+----------------------------------------------------
+  1      Guest Server Query   Query Group   0       
+  2      Admin Server Query   Query Group   0       
+  3      Server Admin         Template      0       
+  4      Normal               Template      0       
+  5      Guest                Template      0       
+  6      Server Admin         Real Group    1       
+  7      Member               Real Group    90      
+  8      Guest                Real Group    99      
+  9      Stamm                Real Group    80      
+  10     VIP                  Real Group    70      
+  11     Police               Real Group    20      
+----------------------------------------------------
+
+```
+
+
 [Debian 7]:http://www.debian.org/
 [Ubuntu 14.04]:http://www.ubuntu.com/
 [Feature]:https://github.com/HWDexperte/ts3observer/wiki/Features
