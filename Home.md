@@ -11,13 +11,14 @@ The tool is currently tested on linux _([Debian 7] and [Ubuntu 14.04] or higher)
 The Installation is really simple, all you do is pull the project, install some dependencies, configure the config skeleton and run the `ts3observer.py` file with python or directly from bash.
 
 ```sh
-git pull https://github.com/HWDexperte/ts3observer.git
+git clone https://github.com/HWDexperte/ts3observer.git
+cd ts3observer
 cp conf/ts3observer.yml.skel conf/ts3observer.yml
 vi conf/ts3observer.yml # Edit this file to your needs
 
 python ts3observer.py run
 # or
-./ts3observer.py
+./ts3observer.py run
 ```
 To update ts3observer, just pull again. All your local configuration files will be ignored by git. But make sure that new config entries will be updated ;)
 ```sh
